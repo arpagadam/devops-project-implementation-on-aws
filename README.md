@@ -1,7 +1,3 @@
-# [Ultimate DevOps Real-World Project Implementation AWS Cloud - 55+ Hands-On Demos](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-
-[![100-Day Milestone](images/100-day-milestone.png "100-Day Milestone: 4,772+ Students, 1 Million+ Minutes of Learning")](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-
 ---
 
 ### What Students Are Building
@@ -12,23 +8,8 @@
 - Helm Deployments for 5 Microservices
 - AWS Services Integration (RDS, DynamoDB, ElastiCache, SQS)
 
-### Coming Soon (Free Updates)
 - **Section 22:** Gateway API (Kubernetes-native ingress, the future of routing)
 - **Section 23:** Istio Service Mesh (traffic management, mTLS, observability)
-
-> **[Enroll Now](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)** | 21 Sections | 55+ Demos | 4.72 Star Rating
-
----
-
-## [What are we going to learn?](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-![What are we going to learn?](./images//00_00_DevOps_Course_Introduction.png)
-
----
-## [Course Details](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-- **Title:** [Ultimate DevOps Real-World Project Implementation AWS Cloud](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
-- **Sub Title:** ALL-IN-ONE: DevOps Implementation - Docker, Kubernetes (AWS EKS), Terraform, CI/CD (GitHub Actions, ArgoCD), Helm, OTEL
-- **Demos:** 55+ Hands-On Practical Demonstrations
-
 ---
 ## [Course Architecture Diagrams](https://stacksimplify.com/courses/ultimate-devops-real-world-project-on-aws/)
 
